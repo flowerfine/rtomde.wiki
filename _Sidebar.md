@@ -1,1 +1,1 @@
-## [Wiki Home](home.md)
+## [Wiki Home](./Home)
