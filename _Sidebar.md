@@ -1,1 +1,1 @@
-中文
+Wiki Home
