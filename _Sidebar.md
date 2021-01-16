@@ -1,2 +1,1 @@
-Wiki Home
-[Wiki Home](wiki/home)
+## [Wiki Home](wiki/home)
